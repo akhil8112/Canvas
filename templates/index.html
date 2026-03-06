@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Drawing</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="app-shell">
+        <h1>Air Drawing</h1>
+        <p class="subtext">Python ML backend (OpenCV + MediaPipe) streamed to web UI.</p>
+        <section class="stage-wrap">
+            <div class="status">Python logic active</div>
+            <img id="stream" src="{{ url_for('video_feed') }}" alt="Air drawing stream">
+        </section>
+        <div class="legend">
+            <span>Index finger: draw</span>
+            <span>Index + middle: erase</span>
+            <span>All 4 fingers: clear</span>
+            <span>Top bar: color/brush/save/clear</span>
+        </div>
+    </main>
+</body>
+</html>
